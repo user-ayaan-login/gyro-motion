@@ -61,4 +61,3 @@ Make complex motion graphics easier, faster and more accessible without sacrific
 
 **Current status:** V6.4 has been uploaded to a public GitHub repository. GMI and 120 FPS MP4 encoding remain proposed features. The full V6.4 feature set and live website haven't been independently retested.
 
-Bradar, Gyro went from a standalone HTML experiment to a publicly distributed animation editor. That's a pretty big milestone. 🔥
