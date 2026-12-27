@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="260" viewBox="0 0 1120 260" role="img" aria-labelledby="title desc">
+<title id="title">Gyro animation workflow</title><desc id="desc">A conceptual diagram: import assets, animate with keyframes, sync to audio, then export video.</desc>
+<rect x="1" y="1" width="1118" height="258" rx="20" stroke="#344740" fill="#151A19"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<g fill="#202A26" stroke="#3C5348"><rect x="24" y="24" width="244" height="212" rx="15"/><rect x="300" y="24" width="244" height="212" rx="15"/><rect x="576" y="24" width="244" height="212" rx="15"/><rect x="852" y="24" width="244" height="212" rx="15"/></g>
+<g fill="none" stroke="#70E7B4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M278 130h12m-5-5 5 5-5 5M554 130h12m-5-5 5 5-5 5M830 130h12m-5-5 5 5-5 5"/>
+<rect x="99" y="55" width="93" height="76" rx="7" stroke-opacity=".5"/><rect x="84" y="68" width="93" height="76" rx="7" fill="#202A26"/><circle cx="109" cy="89" r="7"/><path d="M93 131l25-28 16 16 12-10 21 22"/>
+<path d="M335 140h177M335 65v75" stroke="#4d665c"/><path d="M340 133C377 133 375 77 411 77S455 121 475 104 494 70 507 67" stroke-width="3"/>
+<g fill="#70E7B4" stroke="none"><path d="M340 125l7 8-7 8-7-8z"/><path d="M411 69l7 8-7 8-7-8z"/><path d="M507 59l7 8-7 8-7-8z"/></g>
+<path d="M610 103h11l7-17 9 35 9-52 9 70 9-46 9 10h17l8-26 9 48 9-56 9 72 9-44 9 6h23" stroke-width="2.7"/><path d="M646 60v84M716 60v84" stroke="#93B3A4" stroke-dasharray="3 5" opacity=".6"/>
+<rect x="929" y="59" width="90" height="69" rx="8"/><path d="M929 74h90m-90 39h90M945 59v15m20-15v15m20-15v15m20-15v15M945 113v15m20-15v15m20-15v15m20-15v15"/><path d="M965 83l19 11-19 11z" fill="#70E7B4" stroke="none"/>
+</g>
+<g fill="#F0F7F3" text-anchor="middle" font-size="22" font-weight="700"><text x="146" y="178">Import assets</text><text x="422" y="178">Animate</text><text x="698" y="178">Sync to beats</text><text x="974" y="178">Export video</text></g>
+<g fill="#AFC4B9" text-anchor="middle" font-size="15"><text x="146" y="204">Images, layers &amp; audio</text><text x="422" y="204">Keyframes &amp; curves</text><text x="698" y="204">Audio &amp; motion tools</text><text x="974" y="204">MP4 or WebM</text></g>
+</g></svg>
