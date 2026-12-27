@@ -10,6 +10,9 @@ Gyro Motion is a free, browser-based motion graphics and animation editor design
 
 The goal is to let creators focus on their ideas, whether they are just starting out or building advanced animations.
 
+## Start of Gyro
+Gyro was an imaginary app that was inspired by one video. Based of automation, Gyro was built to make Tweening was easier and to give you features that some apps dont. Gyro is still in development, so there will be changes.
+
 ## Core features
 
 ![Gyro animation workflow: import, animate, sync and export](assets/gyro-workflow.svg)
