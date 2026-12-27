@@ -50,9 +50,9 @@ For a standalone HTML release, download the HTML file and open it in a compatibl
 
 ## Future development
 
-- Gyro Motion Intelligence (GMI): reference-video analysis and editable motion reconstruction.
+- Automanic optimization for Devices
 - Offline MP4 encoding and 4K 90/120 FPS exports.
-- Hardware acceleration and potential NPU integration.
+- Better Optimization for users
 - Creator theme collaborations and improved error recovery.
 
 These are development goals, not confirmed features of V6.4.
