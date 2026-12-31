@@ -31,9 +31,6 @@ Gyro was an imaginary app that was inspired by one video. Based of automation, G
 | Customization | Personalize your workspace with themes and colors. |
 | Performance Monitor | Monitor FPS, estimated RAM and CPU stress where available. |
 
-### V6.4 — Synced Keyframes
-
-Synchronize keyframe movements to preserve relative timing while adjusting animation sequences.
 
 ## Export capabilities
 
@@ -58,6 +55,5 @@ For a standalone HTML release, download the HTML file and open it in a compatibl
 - Better Optimization for users
 - Creator theme collaborations and improved error recovery.
 
-These are development goals, not confirmed features of V6.4.
 
 **Create freely. Animate precisely.**
